@@ -64,14 +64,14 @@ Nmap has its own test server called scanme.nmap.org which is safe to scan.
     
     Fix: Use strong authentication for SSH and keep the web server updated. 
     
-**What I learned**
+# What I learned
 
  - An open port means a service is listening and can be connected to.
  - Nmap helps us discover which ports are open and which services are running.
  - Too many open ports = more chances for attackers to exploit.
  - We should only keep the ports open that we actually need.
 
-**Important Notes**
+# Important Notes
 
  - I only scanned **safe targets** (my own network and scanme.nmap.org).
 
@@ -79,7 +79,7 @@ Nmap has its own test server called scanme.nmap.org which is safe to scan.
 
  - Do not scan random websites, it can get you into trouble.
 
-**Interview Questions**
+# Interview Questions
 
 **1. What is an open port?**
 A port that is accepting connections (a service is listening).
